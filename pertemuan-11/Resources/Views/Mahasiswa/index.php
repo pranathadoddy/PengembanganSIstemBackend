@@ -1,5 +1,7 @@
 <h1>Daftar Mahasiswa</h1>
 
+<a href="/mahasiswa/create" class="btn btn-primary">Tambah Mahasiswa</a>
+
 <table>
     <thead>
         <tr>

@@ -8,3 +8,8 @@ function view($nama, $data = []) {
     $content = ob_get_clean(); // Mengambil output sementara
     require_once __DIR__ . "/Resources/Views/layout.php";
 }
+
+function redirect($url) {
+    header("Location: $url");
+    exit;
+}
