@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="tipe.php" method="post">
+        <p>
+            <label for="name">Name:</label>
+            <input type="text" name="nama" id="nama">
+        </p>
+
+        <p>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="L" id="male">
+            <label for="male">Laki-laki</label>
+            <input type="radio" name="gender" value="P" id="female">
+            <label for="female">Perempuan</label>
+        </p>
+
+        <p>
+            <label for="hobby">Hobby:</label>
+            <input type="checkbox" name="hobby[]" value="Membaca" id="reading">
+            <label for="reading">Membaca</label>
+            <input type="checkbox" name="hobby[]" value="Menulis" id="writing">
+            <label for="writing">Menulis</label>
+            <input type="checkbox" name="hobby[]" value="Olahraga" id="sports">
+            <label for="sports">Olahraga</label>
+        </p>
+
+        <p>
+            <label for="jurusan">Jurusan:</label>
+            <select name="jurusan" id="jurusan">
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Manajemen">Manajemen</option>
+            </select>
+        </p>
+    
+        <input type="submit" value="Submit">
+
+    </form>    
+</body>
+</html>
